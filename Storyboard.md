@@ -4,4 +4,4 @@
 <img width="3042"  alt="Admin" src="https://github.com/user-attachments/assets/16bd368a-7078-4b24-b980-1eaa0a102362" />
 
 # Storyboard
-<img width="1003" height="989" alt="image" src="https://github.com/user-attachments/assets/67f6edb5-878d-43cf-aa9c-3ec864dfff6d" />
+<img width="1003" height="989" alt="image" src="https://github.com/user-attachments/assets/841eaefb-4af2-4d71-85f7-1eac222d3cc0" />
