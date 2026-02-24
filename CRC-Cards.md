@@ -4,31 +4,31 @@
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Store event details | |
-| Maintain waitlist | WaitList |
-| Maintain selected entrants | LotterySystem |
-| Maintain enrolled attendees | |
-| Manage registration period | |
-| Track cancelled entrants | |
+| Maintain event attributes | |
+| Maintain associated waitlist | WaitList |
+| Maintain selected invitations| LotterySystem |
+| Maintain confirmed enrollments | Enrollment |
+| Determine whether registration is open | |
+| Maintain cancelled invitations | Invitation |
 | Enforce geolocation requirement | GeolocationValidator |
-| Track event status | |
-| Generate QR code | QRCodeService |
+| Determine event status | Enrollment |
+| Request QR code generation | QRCodeService |
 
 ## Profile
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Store name, email, phone | |
+| Maintain personal information | |
 | Update personal information | |
-| Delete profile data | |
-| Store device based identity | |
+| Delete profile | |
+| Maintain device identifier | |
 | Manage notification preferences | NotificationService |
 
 ## WaitList
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Store list of entrants | |
+| Maintain list of entrants | |
 | Add entrant | Entrant |
 | Remove entrant | Entrant |
 | Track total count | |
@@ -55,8 +55,8 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Record notification history | NotificationService |
-| Store administrative actions | Administrator |
-| Provide log retrieval for admin to review | Administrator |
+| Record administrative actions | Administrator |
+| Provide logs for admin to review | Administrator |
 
 
 # Services
@@ -67,9 +67,9 @@
 |------------------|---------------|
 | Randomly select entrants from waitlist | WaitList |
 | Select specified number of entrants | WaitList |
-| Handle redraw when someone declines or is cancelled | Event <br> WaitList |
+| Handle replacement draw when someone declines or is cancelled | Event <br> WaitList |
 | Ensure fairness of selection | |
-| Record selection results | Event |
+| Record selection results and create invitations | Event <br> Invitation |
 
 ## NotificationService
 
@@ -93,10 +93,9 @@
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Upload event posters | Event |
-| Update posters | Event |
-| Store image preferences | |
-| Delete images | Event |
+| Associate poster image with event | Event |
+| Replace poster image | Event |
+| Remove poster image | Event |
 
 ## GeolocationValidator
 
@@ -115,23 +114,23 @@
 |------------------|---------------|
 | Join wait list | Event <br> Waitlist |
 | Leave wait list | WaitList <br> Event |
-| Accept invitation | Event |
-| Decline invitation |Event <br> LotterySystem |
-| View event history | Event |
+| Accept invitation | Invitation |
+| Decline invitation |Invitation |
+| View event history | Event <br> Invitation |
 | Receive lottery notifications | NotificationService |
 
 ## Organizer
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Create events | Event <br> QRCodeService <br> ImageService |
+| Create and configure events | Event <br> QRCodeService <br> ImageService |
 | Define registration period | Event |
 | Enable/disable geolocation | Event <br> GeolocationValidator |
 | View wait list | Event <br> WaitList|
 | Trigger lottery draw | LotterySystem <br> Event |
 | Draw replacement entrants | LotterySystem <br> Event |
-| Cancel selected entrants | Event |
-| Export final attendees list | Event |
+| Cancel selected entrants or invitation | Enrollment <br> Invitation |
+| Export final attendees list | Enrollment |
 | Send notifications | NotificationService |
 
 ## Administrator
