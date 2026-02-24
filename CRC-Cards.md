@@ -29,8 +29,8 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Maintain list of entrants | |
-| Add entrant | Event |
-| Remove entrant | Event |
+| Add entrant | Event Entrant |
+| Remove entrant | Event Entrant |
 | Track total count | |
 | Provide eligible pool for draw | LotterySystem  |
 
