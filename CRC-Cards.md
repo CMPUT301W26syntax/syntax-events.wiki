@@ -4,7 +4,7 @@
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Join wait list | Event |
+| Join wait list | Event <br> Waitlist |
 | Leave wait list | WaitList |
 | Accept invitation | LotterySystem |
 | Decline invitation | NotificationService |
@@ -100,3 +100,28 @@
 | Delete profile data | WaitingList |
 | Store device based identity | LotterySystem |
 | Manage notification preferences | Organizer |
+
+## QRCodeService
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Generate QR code for event | Event |
+| Decode scanned QR code | |
+| Link QR code to event details | |
+
+## ImageService
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Upload event posters | Event |
+| Update posters | Administrator |
+| Store image preferences | |
+| Delete images | |
+
+## GeolocationValidator
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Capture device location | Event|
+| Validate location against event requirement | Entrant|
+| Provide map data to organizer | |
