@@ -5,25 +5,25 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Join wait list | Event <br> Waitlist |
-| Leave wait list | WaitList |
-| Accept invitation | LotterySystem |
-| Decline invitation | NotificationService |
-| View event history |  |
-| Receive lottery notifications |  |
+| Leave wait list | WaitList <br> Event |
+| Accept invitation | Event |
+| Decline invitation |Event <br> LotterySystem |
+| View event history | Event |
+| Receive lottery notifications | NotificationService |
 
 ## Organizer
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Create events | Event |
-| Define registration period | WaitList |
-| Enable/disable geolocation | LotterySystem |
-| View wait list | NotificationService |
-| Trigger lottery draw | QRCodeService |
-| Draw replacement entrants | ImageService |
-| Cancel selected entrants |  |
-| Export final attendees list |  |
-| Send notifications |  |
+| Create events | Event <br> QRCodeService <br> ImageService |
+| Define registration period | Event |
+| Enable/disable geolocation | Event <br> GeolocationValidator |
+| View wait list | Event <br> WaitList|
+| Trigger lottery draw | LotterySystem <br> Event |
+| Draw replacement entrants | LotterySystem <br> Event |
+| Cancel selected entrants | Event |
+| Export final attendees list | Event |
+| Send notifications | NotificationService |
 
 ## Administrator
 
@@ -31,37 +31,34 @@
 |------------------|---------------|
 | Remove events | Event |
 | Remove profiles | Profile |
-| Remove organizers | ImageService |
-| Remove images | NotificationService |
-| Browse events/profiles/images | SystemLog |
-| Review notification logs | |
-| Generate event QR code | |
-| Enforce geolocation requirement | |
-| Track event status | |
+| Remove organizers | Profle |
+| Remove images | ImageService |
+| Browse events/profiles/images | Event <br> Profile <br> ImageService|
+| Review notification logs | SystemLog |
 
 ## Event
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Store event details | Organizer |
+| Store event details | |
 | Maintain waitlist | WaitList |
 | Maintain selected entrants | LotterySystem |
-| Maintain enrolled attendees | QRCodeService |
-| Manage registration period | ImageService |
-| Track cancelled entrants | GeolocationValidator |
-| Enforce geolocation requirement | NotificationService |
+| Maintain enrolled attendees | |
+| Manage registration period | |
+| Track cancelled entrants | |
+| Enforce geolocation requirement | GeolocationValidator |
 | Track event status | |
-| Generate QR code | |
+| Generate QR code | QRCodeService |
 
 ## WaitList
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Store list of entrants | Entrant |
-| Add entrant | Event |
-| Remove entrant | LotterySystem |
+| Store list of entrants | |
+| Add entrant | Entrant |
+| Remove entrant | Entrant |
 | Track total count | |
-| Provide eligible pool for draw | |
+| Provide eligible pool for draw | LotterySystem  |
 
 ## SystemLog
 
@@ -69,59 +66,59 @@
 |------------------|---------------|
 | Record notification history | NotificationService |
 | Store administrative actions | Administrator |
-| Provide log retrieval for admin to review | |
+| Provide log retrieval for admin to review | Administrator |
 
 ## LotterySystem
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Randomly select entrants from waitlist | WaitList |
-| Select specified number of entrants | Entrant |
-| Handle redraw when someone declines or is cancelled | Event |
-| Ensure fairness of selection | NotificationService |
-| Record selection results | |
+| Select specified number of entrants | WaitList |
+| Handle redraw when someone declines or is cancelled | Event <br> WaitList |
+| Ensure fairness of selection | |
+| Record selection results | Event |
 
 ## NotificationService
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Send win notifications | SystemLog |
-| Send loss notifications | Event |
-| Send organizer announcements | |
-| Respect entrant notification preferences | |
-| Log all sent notifications | |
+| Send win notifications | Entrant <br> SystemLog |
+| Send loss notifications | Entrant <br> SystemLog |
+| Send organizer announcements | Entrant <br> SystemLog |
+| Respect entrant notification preferences | Profile |
+| Log all sent notifications | SystemLog|
 
 ## Profile
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Store name, email, phone | NotificationService |
-| Update personal information | Event |
-| Delete profile data | WaitingList |
-| Store device based identity | LotterySystem |
-| Manage notification preferences | Organizer |
+| Store name, email, phone | |
+| Update personal information | |
+| Delete profile data | |
+| Store device based identity | |
+| Manage notification preferences | NotificationService |
 
 ## QRCodeService
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Generate QR code for event | Event |
-| Decode scanned QR code | |
-| Link QR code to event details | |
+| Decode scanned QR code | Event |
+| Link QR code to event details | Event |
 
 ## ImageService
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Upload event posters | Event |
-| Update posters | Administrator |
+| Update posters | Event |
 | Store image preferences | |
-| Delete images | |
+| Delete images | Event |
 
 ## GeolocationValidator
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Capture device location | Event|
-| Validate location against event requirement | Entrant|
-| Provide map data to organizer | |
+| Capture device location | Entrant |
+| Validate location against event requirement | Event |
+| Provide map data to organizer | Organizer |
