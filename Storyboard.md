@@ -7,4 +7,4 @@
 
 
 # Storyboard
-<img width="4000" height="1500" alt="Section 1 (3)" src="https://github.com/user-attachments/assets/4d403c9a-2b1b-41d1-9edf-9f969f4706a2" />
+<img width="18954" height="18638" alt="Section 1 (3)" src="https://github.com/user-attachments/assets/29b21ab8-851d-4ebe-8d47-30f92bfc2407" />
