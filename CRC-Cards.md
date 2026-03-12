@@ -46,7 +46,7 @@
 | Create profile document in Firestore | Profile |
 | Retrieve profile by UID from Firestore | Profile |
 | Update existing profile in Firestore | Profile |
-| Delete profile from Firestore | Profile |
+| Delete profile from Firestore | |
 
 ## EntrantHomeRepository
 
