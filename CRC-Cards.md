@@ -87,6 +87,7 @@
 | Hold LiveData for name, description, location, capacity | |
 | Hold LiveData for event and registration dates | |
 | Hold LiveData for poster URI and QR code data | |
+|Hold LiveData for geolocation requirement | |
 
 
 # UI
