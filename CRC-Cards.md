@@ -58,8 +58,7 @@
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Retrieve a single event by event ID from Firestore | EventDetail |
-| Notify caller with loaded event via callback | EventDetail |
+| Retrieve a single event by event ID from Firestore and notify caller via callback | EventDetail |
 
 ## EventJoinRepository
 
