@@ -52,8 +52,7 @@
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Retrieve all events from Firestore | EventDetail |
-| Notify caller with event list via callback | EventDetail |
+| Retrieve all events from Firestore and notify caller via callback | EventDetail |
 
 ## EventDetailRepository
 
