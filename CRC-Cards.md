@@ -53,14 +53,14 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Retrieve all events from Firestore | EventDetail |
-| Notify caller with event list via callback | |
+| Notify caller with event list via callback | EventDetail |
 
 ## EventDetailRepository
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Retrieve a single event by event ID from Firestore | EventDetail |
-| Notify caller with loaded event via callback | |
+| Notify caller with loaded event via callback | EventDetail |
 
 ## EventJoinRepository
 
@@ -76,7 +76,7 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Retrieve all events by organizer UID from Firestore | EventDetail |
-| Notify caller with event list via callback | |
+| Notify caller with event list via callback | EventDetail |
 
 
 # ViewModel
