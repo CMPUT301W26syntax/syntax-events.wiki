@@ -1,145 +1,110 @@
 # Domain
 
-## Event
-
-| Responsibilities | Collaborators |
-|------------------|---------------|
-| Maintain event attributes | |
-| Maintain associated waitlist | WaitList |
-| Maintain selected invitations| LotterySystem |
-| Maintain confirmed enrollments | Enrollment |
-| Determine whether registration is open | |
-| Maintain cancelled invitations | Invitation |
-| Enforce geolocation requirement | GeolocationValidator |
-| Determine event status | Enrollment |
-| Request QR code generation | QRCodeService |
-
 ## Profile
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Maintain personal information | |
-| Update personal information | |
-| Delete profile | |
+| Maintain personal information (name, email, phone) | |
+| Maintain role flags (isEntrant, isOrganizer) | |
 | Maintain device identifier | |
-| Manage notification preferences | NotificationService |
+| Maintain notification preferences | |
 
-## WaitList
-
-| Responsibilities | Collaborators |
-|------------------|---------------|
-| Maintain list of entrants | |
-| Add entrant | Event <br> Entrant |
-| Remove entrant | Event <br> Entrant |
-| Track total count | |
-| Provide eligible pool for draw | LotterySystem  |
-
-## Invitation
+## EventDetail
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Track status of invitation | |
-| Link entrant to event when selected | Entrant <br> Event |
-| Trigger enrollment when accepted | Enrollment <br> Event |
-
-## Enrollment
-
-| Responsibilities | Collaborators |
-|------------------|---------------|
-| Represent confirmed participation | Event <br> Entrant |
-| Enforce capacity rule | Event |
-| Allow cancellation | Event <br> Invitation|
-
-## SystemLog
-
-| Responsibilities | Collaborators |
-|------------------|---------------|
-| Record notification history | NotificationService |
-| Record administrative actions | Administrator |
-| Provide logs for admin to review | Administrator |
+| Carry event data between Firestore and UI | |
+| Expose all event fields via getters/setters | |
+| Hold eventId assigned from Firestore | |
 
 
 # Services
 
-## LotterySystem
+## AuthenticationService
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Randomly select entrants from waitlist | WaitList |
-| Select specified number of entrants | WaitList |
-| Handle replacement draw when someone declines or is cancelled | Event <br> WaitList |
-| Ensure fairness of selection | |
-| Record selection results and create invitations | Event <br> Invitation |
-
-## NotificationService
-
-| Responsibilities | Collaborators |
-|------------------|---------------|
-| Send win notifications | Entrant <br> SystemLog |
-| Send loss notifications | Entrant <br> SystemLog |
-| Send organizer announcements | Entrant <br> SystemLog |
-| Respect entrant notification preferences | Profile |
-| Log all sent notifications | SystemLog|
+| Sign in user anonymously via Firebase | |
+| Return current user ID | |
+| Sign out current user | |
+| Notify caller of result via callback | |
 
 ## QRCodeService
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Generate QR code for event | Event |
-| Decode scanned QR code | Event |
-| Link QR code to event details | Event |
+| Generate QR code bitmap from event ID | |
+| Decode QR code bitmap back to string | |
 
-## ImageService
 
-| Responsibilities | Collaborators |
-|------------------|---------------|
-| Associate poster image with event | Event |
-| Replace poster image | Event |
-| Remove poster image | Event |
+# Repositories
 
-## GeolocationValidator
+## ProfileRepository
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Capture device location | Entrant |
-| Validate location against event requirement | Event |
-| Provide map data to organizer | Organizer |
+| Create profile document in Firestore | Profile |
+| Retrieve profile by UID from Firestore | Profile |
+| Update existing profile in Firestore | Profile |
+| Delete profile from Firestore | Profile |
 
-
-# Actors
-
-## Entrant
+## EntrantHomeRepository
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Join wait list | Event <br> Waitlist |
-| Leave wait list | WaitList <br> Event |
-| Accept invitation | Invitation |
-| Decline invitation |Invitation |
-| View event history | Event <br> Invitation |
-| Receive lottery notifications | NotificationService |
+| Retrieve all events from Firestore | EventDetail |
+| Notify caller with event list via callback | |
 
-## Organizer
+## EventDetailRepository
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Create and configure events | Event <br> QRCodeService <br> ImageService |
-| Define registration period | Event |
-| Enable/disable geolocation | Event <br> GeolocationValidator |
-| View wait list | Event <br> WaitList|
-| Trigger lottery draw | LotterySystem <br> Event |
-| Draw replacement entrants | LotterySystem <br> Event |
-| Cancel selected entrants or invitation | Enrollment <br> Invitation |
-| Export final attendees list | Enrollment |
-| Send notifications | NotificationService |
+| Retrieve a single event by event ID from Firestore | EventDetail |
+| Notify caller with loaded event via callback | |
 
-## Administrator
+## EventJoinRepository
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Remove events | Event |
-| Remove profiles | Profile |
-| Remove organizers | Profle |
-| Remove images | ImageService |
-| Browse events/profiles/images | Event <br> Profile <br> ImageService|
-| Review notification logs | SystemLog |
+| Check whether a user has joined an event's waitlist | |
+| Add user to event waitlist in Firestore | |
+| Remove user from event waitlist in Firestore | |
+| Notify caller of result via callback | |
+
+## OrganizerEventsRepository
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Retrieve all events by organizer UID from Firestore | EventDetail |
+| Notify caller with event list via callback | |
+
+
+# ViewModel
+
+## EventViewModel
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Share event creation data across creation fragments | |
+| Hold LiveData for name, description, location, capacity | |
+| Hold LiveData for event and registration dates | |
+| Hold LiveData for poster URI and QR code data | |
+
+
+# UI
+
+## HomeBar
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Provide shared navigation bar setup for all fragments | |
+| Navigate to Home, User, QR Scanner, Notifications on tap | |
+
+## EventAdapter
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Bind EventDetail list to a RecyclerView | EventDetail |
+| Display event name and poster image per item | |
+| Notify listener on item click | |
+| Update displayed list when data changes | |
