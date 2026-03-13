@@ -38,6 +38,18 @@
 | Maintain the current status of the invitation | |
 | Maintain timestamps for when the invitation was sent and when a response occurred | |
 
+## Notification
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Represent a notification linked to a user and an event | Profile, EventDetail |
+| Store identifying information for an notification | |
+| Maintain the user associated with the notification | Profile |
+| Maintain the event associated with the notification | EventDetail |
+| Maintain the notification title and message | |
+| Maintain notification sent time and read status | |
+| Maintain notification status | |
+
 
 # Services
 
