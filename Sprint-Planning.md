@@ -25,4 +25,4 @@
 | US 03.01.01 US 03.04.01US 03.03.01 US 03.06.01 US 03.07.01 javadoc comments and test cases for classes made by me|Yixing |
 | Everything UML. Made small fixes to admin, created test cases and javadoc to classes made by me  |Jessu |
 | US 02.04.01 including cloud based storage of posters in Firebase | Liam |
-| US 
+| US 01.04.01, US 01.05.02, US 01.05.03, Tests, javadocs, comments for classes made by me, wrote CRC cards for part 4 | Anupam |
