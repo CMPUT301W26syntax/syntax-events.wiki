@@ -17,6 +17,27 @@
 | Expose all event fields via getters/setters | |
 | Hold eventId assigned from Firestore | |
 
+## ImageItem
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Represent an event poster image and its associated uploader | |
+| Store image data and uploader information for use by the UI | |
+| Provide image data when retrieved from storage | |
+| Retrieve an event poster image using an event identifier | |
+| Notify callers when image retrieval succeeds or fails | |
+
+## Invitation
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Represent an invitation linking a user to an event | EventDetail |
+| Store identifying information for an invitation | |
+| Maintain the event associated with the invitation | EventDetail |
+| Maintain the user associated with the invitation | Profile |
+| Maintain the current status of the invitation | |
+| Maintain timestamps for when the invitation was sent and when a response occurred | |
+
 
 # Services
 
@@ -36,6 +57,14 @@
 | Generate QR code bitmap from event ID | |
 | Decode QR code bitmap back to string | |
 
+## CSVService
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Generate CSV-formatted text representing lottery winner profiles | Profile |
+| Extract profile names from lottery winner data for CSV output | Profile |
+| Provide CSV data representing lottery winners for export | Profile |
+| Store generated CSV data as a downloadable file | Profile |
 
 # Repositories
 
@@ -76,6 +105,15 @@
 | Retrieve all events by organizer UID from Firestore | EventDetail |
 | Notify caller with event list via callback | EventDetail |
 
+## InvitationRepository
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Retrieve a pending invitation for a specific user | Invitation |
+| Convert retrieved invitation data into Invitation domain objects | Invitation |
+| Assign the Firestore document ID to the retrieved invitation | Invitation |
+| Update an invitation to mark it as accepted or declined and record response time | Invitation |
+
 
 # ViewModel
 
@@ -107,3 +145,94 @@
 | Display event name and poster image per item | |
 | Notify listener on item click | |
 | Update displayed list when data changes | |
+
+## AdminBrowseEvents
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Retrieve all events for administrative browsing | Event |
+| Convert retrieved event data into domain objects | Event |
+| Maintain event data and corresponding IDs for display | Event |
+| Provide event data to the adapter for list presentation | AdminEventAdapter |
+| Trigger UI updates when the event list  changes | AdminEventAdapter|
+
+
+## AdminBrowseImages
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Retrieve event poster image data for administrative browsing | ImageItem |
+| Extract poster URL and associated event information from retrieved event data | ImageItem |
+| Create ImageItem objects representing event poster images | ImageItem |
+| Maintain lists of poster images and their corresponding event IDs for display | ImageItem  |
+| Provide image data to ImageAdapter for presentation in a list | ImageAdapter| 
+| Notify the adapter when the image list changes so the UI refreshes | ImageAdapter |
+
+## AdminBrowseProfiles
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Retrieve all user profiles for administrative browsing | Profile |
+| Convert retrieved profile data into Profile domain objects | Profile |
+| Maintain lists of profiles and their corresponding IDs for display | Profile |
+| Provide profile data to ProfileAdapter for presentation in a list | ProfileAdapter |
+| Notify the adapter when the profile list changes so the UI refreshes | ProfileAdapter |
+
+## AdminEventAdapter
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Bind Event data to RecyclerView list items for administrative browsing | Event |
+| Display event title, organizer, and location information in each list item | Event |
+| Provide event details and identifier when an admin selects the details action | Event |
+| Package event information into a bundle for navigation to the event details screen | Event |
+
+## AdminEventDetails
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Receive event information passed from the event list screen | Event |
+| Display detailed event information for administrative review | Event |
+| Provide an action for administrators to remove an event | Event |
+| Initiate deletion of the selected event from the system | Event |
+| Navigate back after an event has been removed | AdminBrowseEvents | 
+
+## AdminImageDetails
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Receive image information passed from the image browsing screen | ImageItem |
+| Display the selected event poster image for administrative review | ImageItem |
+| Display information about who uploaded the image | ImageItem |
+| Provide an administrative action to remove an event poster image | ImageItem |
+| Return to the image browsing screen after the image is removed | AdminBrowseImages |
+
+## AdminProfileDetails
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Receive  and display profile information passed from the profile browsing screen | Profile |
+| Display profile status and role information | Profile |
+| Provide and initiate an administrative action to remove a user profile | Profile |
+| Provide and initiate an administrative action to remove organizer privileges from a profile | Profile |
+| Return to the profile browsing screen after profile changes | AdminBrowseProfiles |
+
+## ImageAdapter
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Bind ImageItem data to list items for display in an image browsing list | ImageItem |
+| Display preview images associated with events | ImageItem |
+| Provide an action to view detailed information about a selected image | ImageItem |
+| Package selected image information for navigation to the image details screen | ImageItem |
+| Initiate navigation to the admin image details interface when an image is selected | AdminImageDetails |
+
+## ProfileAdapter
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Bind Profile data to list items for administrative browsing | Profile |
+| Display profile name and role information in each list item | Profile |
+| Provide an action to view detailed information for a selected profile | Profile |
+| Package selected profile information for navigation to the profile details screen | Profile |
+| Initiate navigation to the admin profile details interface when a profile is selected | AdminProfileDetails |
