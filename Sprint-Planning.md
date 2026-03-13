@@ -3,7 +3,7 @@
 | Issue being done this week | People doing them |
 |------------------|---------------|
 | US 01.02.01, US 01.02.02, US 01.02.04, US 01.01.01, US 01.01.02 | Prajan |
-
+| Homebar | Jessu |
 
 ## Week 2 (March 2 - March 8)
 
@@ -12,6 +12,7 @@
 | US 01.02.03, Different home screens for different roles | Prajan |
 | US 01.05.04，US 01.05.05，US 01.06.02 Make the event detail page, US 01.01.03 | William |
 | US US 03.02.01 US 03.05.01 Browse and remove profiles |Yixing |
+| US 02.01.01, US 02.01.04, US 02.02.03, US 02.04.01 |Jessu |
 
 ## Week(?) 3 (March 9 - March 13)
 
@@ -20,3 +21,4 @@
 | US 01.07.01, Made the app gorgeous, Tests and javadocs and comments for classes made by prajan | Prajan |
 | Make the test case for my class, add javadoc comments to those class | William |
 | US 03.01.01 US 03.04.01US 03.03.01 US 03.06.01 US 03.07.01 javadoc comments and test cases for classes made by me|Yixing |
+| Everything UML. Made small fixes to admin, created test cases and javadoc to classes made by me  |Jessu |
