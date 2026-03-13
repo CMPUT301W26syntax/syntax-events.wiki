@@ -5,5 +5,5 @@
 <img width="3042"  alt="Admin part3" src="https://github.com/user-attachments/assets/d7ddafbd-deb8-47e5-898d-de0953875961" />
 
 
-# Storyboard, please open in new tab
+# Storyboard
 <img width="12129" alt="Storyboard part3" src="https://github.com/user-attachments/assets/ebb0f3d8-fa9f-4e7b-992c-d949d0f0c7b6" />
