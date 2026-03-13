@@ -50,6 +50,17 @@
 | Maintain notification sent time and read status | |
 | Maintain notification status | |
 
+## WaitlistEntrant
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Represent an entrant on an event waitlist | EventDetail |
+| Store identifying information linking a user to an event | Profile |
+| Maintain waitlist join time | |
+| Maintain entrant geolocation data when required | |
+| Maintain entrant waitlist status | |
+| Provide entrant data for waitlist and lottery workflows | LotteryRepository |
+
 
 # Services
 
@@ -125,6 +136,35 @@
 | Convert retrieved invitation data into Invitation domain objects | Invitation |
 | Assign the Firestore document ID to the retrieved invitation | Invitation |
 | Update an invitation to mark it as accepted or declined and record response time | Invitation |
+
+## NotificationRepository
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Send a notification and store it in Firestore | Notification |
+| Retrieve notifications for a specific user from Firestore | Notification |
+| Mark a notification as read in Firestore | Notification |
+| Convert retrieved notification data into Notification domain objects | Notification |
+| Notify caller when notification data is available | Notification |
+
+## LotteryRepository
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Run a lottery for a specific event | WaitlistEntrant |
+| Draw replacement entrants for an event when required | WaitlistEntrant |
+| Retrieve selected entrants from a lottery | WaitlistEntrant |
+| Retrieve cancelled entrants for an event | WaitlistEntrant |
+| Retrieve enrolled entrants for an event | WaitlistEntrant |
+
+## WaitlistRepository
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Retrieve waitlist entrants for a specific event from Firestore | WaitlistEntrant |
+| Update an entrant's waitlist status in Firestore | WaitlistEntrant |
+| Count the number of entrants on an event waitlist | WaitlistEntrant |
+| Provide waitlist data for event management workflows | EventDetail |
 
 
 # ViewModel
