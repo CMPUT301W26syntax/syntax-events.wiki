@@ -10,9 +10,11 @@
 | Issue being done this week | People doing them |
 |------------------|---------------|
 | US 01.02.03, Different home screens for different roles | Prajan |
+| US 01.05.04，US 01.05.05，US 01.06.02 Make the event detail page, US 01.01.03 | William |
 
 ## Week(?) 3 (March 9 - March 13)
 
 | Work being done this week | People doing them |
 |------------------|---------------|
 | US 01.07.01, Made the app gorgeous, Tests and javadocs and comments for classes made by prajan | Prajan |
+| Make the test case for my class, add javadoc comments to those class | William |
