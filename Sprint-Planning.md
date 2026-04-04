@@ -16,7 +16,7 @@
 | US 02.01.01, US 02.01.04, US 02.02.03, US 02.04.01 |Jessu |
 | US 01.06.01, US 02.01.01 | Liam |
 
-## Week(?) 3 (March 9 - March 13)
+## Week 3 (March 9 - March 13)
 
 | Work being done this week | People doing them |
 |------------------|---------------|
@@ -26,3 +26,21 @@
 | Everything UML. Made small fixes to admin, created test cases and javadoc to classes made by me  |Jessu |
 | US 02.04.01 including cloud based storage of posters in Firebase | Liam |
 | US 01.04.01, US 01.05.02, US 01.05.03, Tests, javadocs, comments for classes made by me, wrote CRC cards for part 4 | Anupam |
+
+## Week 4 (March 14 - March 20)
+
+| Work being done this week | People doing them |
+|------------------|---------------|
+| US 03.09.01, US 02.04.02, bonus features such as image caching, profile history, organizer managing event, and ui improvement | Prajan |
+
+## Week 5 (March 21 - March 27)
+
+| Work being done this week | People doing them |
+|------------------|---------------|
+| US 02.08.02, US 01.08.02, US 01.08.01, US 02.08.01, US 03.10.01, bonus feature of reporting comments | Prajan |
+
+## Week 6 (March 28 - April 4)
+
+| Work being done this week | People doing them |
+|------------------|---------------|
+| Fixed geolocation enforcement, fixed list of entrants not showing entrants, fixed user not receiving any invitations, completed UI | Prajan |
