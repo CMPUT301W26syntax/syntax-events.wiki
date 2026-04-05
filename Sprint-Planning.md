@@ -32,15 +32,18 @@
 | Work being done this week | People doing them |
 |------------------|---------------|
 | US 03.09.01, US 02.04.02, bonus features such as image caching, profile history, organizer managing event, and ui improvement | Prajan |
+| US 01.05.06 US 01.05.07 private event issues | Yixing |
 
 ## Week 5 (March 21 - March 27)
 
 | Work being done this week | People doing them |
 |------------------|---------------|
 | US 02.08.02, US 01.08.02, US 01.08.01, US 02.08.01, US 03.10.01, bonus feature of reporting comments | Prajan |
+| US 02.01.02 US 02.01.03 more private event issues | Yixing |
 
 ## Week 6 (March 28 - April 4)
 
 | Work being done this week | People doing them |
 |------------------|---------------|
 | Fixed geolocation enforcement, fixed list of entrants not showing entrants, fixed user not receiving any invitations, completed UI | Prajan |
+| Finishing test cases and Javadoc for previous admin issues and current private event issues | Yixing |
