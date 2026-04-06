@@ -1,9 +1,8 @@
 # UI mockup
 
-<img width="4089" alt="Entrant part3" src="https://github.com/user-attachments/assets/daafbaae-8fc3-40b8-bcd9-2eb72f874da2" />
-<img width="3677" alt="Organizer part3" src="https://github.com/user-attachments/assets/33c8f2d1-46ac-47f8-bafd-83ce3b6bb788" />
-<img width="3042"  alt="Admin part3" src="https://github.com/user-attachments/assets/d7ddafbd-deb8-47e5-898d-de0953875961" />
-
+<img width="4089"  alt="EntrantPart4" src="https://github.com/user-attachments/assets/74cd0336-7148-48f7-8a1d-9b51e1284db9" />
+<img width="3677"  alt="OrganizerPart4" src="https://github.com/user-attachments/assets/70412a4d-4a8a-4401-897c-88256899480b" />
+<img width="3042"  alt="AdminPart4" src="https://github.com/user-attachments/assets/f7221c2b-d588-443a-948a-324de055c541" />
 
 # Storyboard
-<img width="12129" alt="Storyboard part3" src="https://github.com/user-attachments/assets/ebb0f3d8-fa9f-4e7b-992c-d949d0f0c7b6" />
+<img width="12129" alt="storyboardPart4" src="https://github.com/user-attachments/assets/4ce5fadb-6029-451b-9838-5bdf98436bfb" />
