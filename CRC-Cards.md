@@ -152,7 +152,7 @@
 |------------------|---------------|
 | Check whether a user is a co organizer for an event | EventDetail |
 | Add a user as a co organizer for an event | Profile |
-| Search for eligible entrants to assign as co-organizers | Profile |
+| Search for eligible entrants to assign as co organizers | Profile |
 | Send co organizer invitations to selected users | Notification |
 | Manage co organizer assignment and invitation workflows | Invitation |
 
