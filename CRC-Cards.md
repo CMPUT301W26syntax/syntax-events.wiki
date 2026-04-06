@@ -190,6 +190,8 @@
 | Add a comment | Comment |
 | Retrieve comments for a specific event | Comment |
 | Delete a comment | Comment |
+| Report a comment for moderation workflows | Comment |
+| Retrieve all comments for review and moderation workflows | Comment |
 | Provide comment data for event discussion workflows | EventDetail |
 
 ## PrivateEventInvitationRepository
