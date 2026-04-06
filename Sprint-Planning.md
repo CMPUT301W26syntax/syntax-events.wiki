@@ -48,6 +48,7 @@
 
 | Work being done this week | People doing them |
 |------------------|---------------|
-| Fixed geolocation enforcement, fixed list of entrants not showing entrants, fixed user not receiving any invitations, completed UI | Prajan | Test cases and UML | Jessu | 
+| Fixed geolocation enforcement, fixed list of entrants not showing entrants, fixed user not receiving any invitations, completed UI | Prajan |
+| Test cases and UML | Jessu | 
 | Finishing test cases and Javadoc for previous admin issues and current private event issues | Yixing |
 | US 02.09.01, US 01.09.01，co-organizer invitation, finish javadoc and testcase for the my remained class, storyboard | William |
