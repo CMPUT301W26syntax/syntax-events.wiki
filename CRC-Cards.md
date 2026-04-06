@@ -65,14 +65,10 @@
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-|Represent a comment associated with an event | EventDetail |
-|Store comment text, author information, and timestamp | Profile |
-|Maintain report status information for moderation workflows | AdminProfileDetails |
-|Provide comment data for display and management in the UI | CommentAdapter |
-
-
-
-
+| Represent a comment associated with an event | EventDetail |
+| Store comment text, author information, and timestamp | Profile |
+| Maintain report status information for moderation workflows | AdminProfileDetails |
+| Provide comment data for display and management in the UI | CommentAdapter |
 
 # Services
 
@@ -128,10 +124,19 @@
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Check whether a user has joined an event's waitlist | |
-| Add user to event waitlist in Firestore | |
-| Remove user from event waitlist in Firestore | |
-| Notify caller of result via callback | |
+| Check whether a user has joined an event's waitlist | 
+| Add user to event waitlist in Firestore | 
+| Remove user from event waitlist in Firestore | 
+| Notify caller of result via callback | 
+
+## EventLotteryRepository
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Run a lottery for a specific event | WaitlistEntrant |
+| Select entrants based on event lottery settings | EventDetail |
+| Process selected entrants and update their status | Invitation |
+| Support replacement selection when spaces reopen | Notification |
 
 ## OrganizerEventsRepository
 
@@ -178,6 +183,14 @@
 | Count the number of entrants on an event waitlist | WaitlistEntrant |
 | Provide waitlist data for event management workflows | EventDetail |
 
+## CommentRepository
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Add a comment to Firestore | Comment |
+| Retrieve comments for a specific event | Comment |
+| Delete a comment from Firestore | Comment |
+| Provide comment data for event discussion workflows | EventDetail |
 
 # ViewModel
 
