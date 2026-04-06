@@ -40,6 +40,7 @@
 | Work being done this week | People doing them |
 |------------------|---------------|
 | US 02.08.02, US 01.08.02, US 01.08.01, US 02.08.01, US 03.10.01, bonus feature of reporting comments | Prajan |
+| US 01.04.03 US 02.07.01 US 03.08.01 US 02.06.04 US 02.07.02 US 02.07.03 | Jessu |
 | US 02.01.02 US 02.01.03 more private event issues | Yixing |
 | US 01.01.06, fix filter bug, javadoc and testcase | William |
 
@@ -47,6 +48,6 @@
 
 | Work being done this week | People doing them |
 |------------------|---------------|
-| Fixed geolocation enforcement, fixed list of entrants not showing entrants, fixed user not receiving any invitations, completed UI | Prajan |
+| Fixed geolocation enforcement, fixed list of entrants not showing entrants, fixed user not receiving any invitations, completed UI | Prajan | Test cases and UML | Jessu | 
 | Finishing test cases and Javadoc for previous admin issues and current private event issues | Yixing |
 | US 02.09.01, US 01.09.01，co-organizer invitation, finish javadoc and testcase for the my remained class, storyboard | William |
