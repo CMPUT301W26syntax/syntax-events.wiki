@@ -134,9 +134,10 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Run a lottery for a specific event | WaitlistEntrant |
-| Select entrants based on event lottery settings | EventDetail |
+| Select entrant candidates for lottery processing | EventDetail |
 | Process selected entrants and update their status | Invitation |
-| Support replacement selection when spaces reopen | Notification |
+| Support replacement selection when spaces reopen | WaitlistEntrant |
+| Send winner invitations and not-chosen notifications | Notification |
 
 ## OrganizerEventsRepository
 
