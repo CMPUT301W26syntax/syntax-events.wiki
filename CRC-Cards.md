@@ -5,7 +5,7 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Maintain personal information (name, email, phone) | |
-| Maintain role flags (isEntrant, isOrganizer) | |
+| Maintain role flags (isAdmin, isOrganizer) | |
 | Maintain device identifier | |
 | Maintain notification preferences | |
 
@@ -59,7 +59,7 @@
 | Maintain waitlist join time | |
 | Maintain entrant geolocation data when required | 
 | Maintain entrant waitlist status | |
-| Provide entrant data for waitlist and lottery workflows | LotteryRepository |
+| Provide entrant data for waitlist and lottery workflows | EventLotteryRepository |
 
 ## Comment
 
