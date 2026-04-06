@@ -187,9 +187,9 @@
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Add a comment to Firestore | Comment |
+| Add a comment | Comment |
 | Retrieve comments for a specific event | Comment |
-| Delete a comment from Firestore | Comment |
+| Delete a comment | Comment |
 | Provide comment data for event discussion workflows | EventDetail |
 
 ## PrivateEventInvitationRepository
