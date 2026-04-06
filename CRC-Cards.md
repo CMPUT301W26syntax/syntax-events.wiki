@@ -61,6 +61,18 @@
 | Maintain entrant waitlist status | |
 | Provide entrant data for waitlist and lottery workflows | LotteryRepository |
 
+## Comment
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+|Represent a comment associated with an event | EventDetail |
+|Store comment text, author information, and timestamp | Profile |
+|Maintain report status information for moderation workflows | AdminProfileDetails |
+|Provide comment data for display and management in the UI | CommentAdapter |
+
+
+
+
 
 # Services
 
