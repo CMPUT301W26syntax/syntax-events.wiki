@@ -67,7 +67,7 @@
 |------------------|---------------|
 | Represent a comment associated with an event | EventDetail |
 | Store comment text, author information, and timestamp | Profile |
-| Maintain report status information for moderation workflows | AdminProfileDetails |
+| Maintain report status information for moderation workflows | CommentRepository |
 | Provide comment data for display and management in the UI | CommentAdapter |
 
 # Services
