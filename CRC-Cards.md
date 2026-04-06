@@ -57,7 +57,7 @@
 | Represent an entrant on an event waitlist | EventDetail |
 | Store identifying information linking a user to an event | Profile |
 | Maintain waitlist join time | |
-| Maintain entrant geolocation data when required | |
+| Maintain entrant geolocation data when required | 
 | Maintain entrant waitlist status | |
 | Provide entrant data for waitlist and lottery workflows | LotteryRepository |
 
@@ -204,6 +204,16 @@
 | Hold LiveData for poster URI and QR code data | |
 |Hold LiveData for geolocation requirement | |
 
+## EventFilterViewModel
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Maintain filter state for event browsing (start date, end date, capacity) | EventDetail |
+| Store and update filter values using LiveData	
+| Provide filtered values to UI components for event listing | EventAdapter |
+| Support setting filters using start date, end date, and capacity inputs	
+| Clear all applied filters when requested	
+| Provide helper methods to check if filters are active
 
 # UI
 
@@ -232,7 +242,6 @@
 | Maintain event data and corresponding IDs for display | Event |
 | Provide event data to the adapter for list presentation | AdminEventAdapter |
 | Trigger UI updates when the event list  changes | AdminEventAdapter|
-
 
 ## AdminBrowseImages
 
@@ -313,3 +322,21 @@
 | Provide an action to view detailed information for a selected profile | Profile |
 | Package selected profile information for navigation to the profile details screen | Profile |
 | Initiate navigation to the admin profile details interface when a profile is selected | AdminProfileDetails |
+
+## CommentAdapter
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Bind Comment data to a RecyclerView | Comment |
+| Display comment text, author, and timestamp in the UI | Profile |
+| Support comment deletion and reporting actions | CommentRepository | 
+| Update displayed comment data when the list changes	
+
+## NotificationAdapter
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Bind Notification data to a RecyclerView | Notification |
+| Display notification title, message, and status in the UI 
+| Support updating the notification list when data changes | NotificationRepository |
+| Provide notification data for user-facing event updates | EventDetail |
