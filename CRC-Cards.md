@@ -341,7 +341,7 @@
 |------------------|---------------|
 | Bind Comment data to a RecyclerView | Comment |
 | Display comment text, author, and timestamp in the UI | Profile |
-| Support comment deletion and reporting actions | CommentRepository | 
+| Forward comment deletion and reporting actions from the UI | CommentRepository | 
 | Update displayed comment data when the list changes	
 
 ## NotificationAdapter
@@ -349,9 +349,9 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Bind Notification data to a RecyclerView | Notification |
-| Display notification title, message, and status in the UI 
+| Display notification title, message, and status in the UI | Notification |
 | Support updating the notification list when data changes | NotificationRepository |
-| Provide notification data for user-facing event updates | EventDetail |
+| Format notification timestamps for display
 
 ## InviteEntrantAdapter
 
