@@ -145,6 +145,16 @@
 | Retrieve all events by organizer UID from Firestore | EventDetail |
 | Notify caller with event list via callback | EventDetail |
 
+## CoOrganizerRepository
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Check whether a user is a co organizer for an event | EventDetail |
+| Add a user as a co organizer for an event | Profile |
+| Search for eligible entrants to assign as co-organizers | Profile |
+| Send co organizer invitations to selected users | Notification |
+| Manage co organizer assignment and invitation workflows | Invitation |
+
 ## InvitationRepository
 
 | Responsibilities | Collaborators |
@@ -181,6 +191,15 @@
 | Retrieve comments for a specific event | Comment |
 | Delete a comment from Firestore | Comment |
 | Provide comment data for event discussion workflows | EventDetail |
+
+## PrivateEventInvitationRepository
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Search for entrants eligible for private event invitation | Profile |
+| Send invitations to selected users for a private event | Invitation |
+| Add invited users to a private event’s invited user list | EventDetail |
+| Manage private event invitation workflows in Firestore | Notification |
 
 # ViewModel
 
@@ -330,3 +349,20 @@
 | Display notification title, message, and status in the UI 
 | Support updating the notification list when data changes | NotificationRepository |
 | Provide notification data for user-facing event updates | EventDetail |
+
+## InviteEntrantAdapter
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Bind searchable entrant profile data to a RecyclerView | Profile |
+| Display entrant information for invitation selection | Profile |
+| Notify the UI when an entrant is selected for invitation | PrivateEventInvitationRepository |
+| Update displayed entrant data when search results change |
+
+## EntrantNameAdapter
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Bind entrant profile names to a RecyclerView | Profile |
+| Display entrant names in the UI | Profile |
+| Update the displayed profile list when data changes
